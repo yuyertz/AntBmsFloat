@@ -1,0 +1,2 @@
+-keep class com.antbms.floatmonitor.model.** { *; }
+-keep class com.antbms.floatmonitor.protocol.** { *; }

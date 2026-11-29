@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 外层高光镜面边缘 -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#80FFFFFF"
+                android:centerColor="#22FFFFFF"
+                android:endColor="#55FFFFFF" />
+            <corners android:radius="30dp" />
+        </shape>
+    </item>
+    <!-- 内层半透明液态玻璃主体 -->
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="1dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#B8242428"
+                android:endColor="#CC141416" />
+            <corners android:radius="29dp" />
+        </shape>
+    </item>
+</layer-list>
